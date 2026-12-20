@@ -1,16 +1,54 @@
-## Hi there 👋
+# Shaked Dadon
 
-<!--
-**shakeddadon6-ui/shakeddadon6-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Information Systems Student | SOC & Cybersecurity | AI Automation | Cloud, Data & Threat Intelligence**
 
-Here are some ideas to get you started:
+Third-year Information Systems student focused on security operations, threat intelligence, and AI-driven automation. I build live, demonstrable security tooling — synthetic-data demos that show how a modern SOC triages alerts, enriches them with threat intelligence, and turns raw signals into decisions an analyst can act on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Previously: team lead in an elite classified technological unit, Israeli Air Force (2016–2019), recognized with an excellence certificate for a technological improvement.
+
+## Featured Projects
+
+### AI SOC Triage Agent
+AI-powered Tier-1/Tier-2 SOC alert triage with threat-intelligence enrichment and SOAR-style response guidance, mapped to MITRE ATT&CK. Includes detection-rule export, a MITRE coverage heat map, measured triage accuracy on labeled alerts, and a purple-team simulator.
+
+- Live demo: https://ai-soc-triage-agent.vercel.app
+- Repository: https://github.com/shakeddadon6-ui/ai-soc-triage-agent
+
+### 3D Cyber Radar
+A live cyber-threat visualization with timeline replay, layered map views, an explained risk score, and smart alerting — built as an operations-wall style view of the threat landscape. Connects to the AI SOC Triage Agent so a radar signal can flow straight into triage.
+
+- Live demo: https://3d-cyber-radar.vercel.app
+- Repository: https://github.com/shakeddadon6-ui/3d-cyber-radar
+
+## Hands-On Security Work
+
+Inside the AI SOC Triage Agent repository:
+
+- **Detection lab** — guided, reproducible lab scenarios for practicing alert investigation: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/lab
+- **Incident write-ups** — documented incident investigations from detection to disposition: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/docs/incidents
+- **Case studies** — deeper analysis of representative alert cases: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/docs/case-studies
+- **Detection pack** — detection content ready to review and adapt: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/detections
+
+All demo data is synthetic. No real alerts, organizations, or personal data are used.
+
+## Core Capabilities
+
+- Security Operations Center (SOC) operations — alert triage, escalation, and disposition
+- Cybersecurity and information security fundamentals
+- Threat intelligence enrichment and adversary behavior analysis (MITRE ATT&CK)
+- Detection engineering — rule design, coverage mapping, and validation
+- Incident investigation and response documentation
+- AI automation for security workflows — enrichment, summarization, and decision support
+- Cloud and data infrastructure for security analytics
+- Risk scoring and security visualization for operations teams
+
+## Currently
+
+- Completing a bachelor's degree in Information Systems
+- Looking for a student role in SOC / cybersecurity / AI automation
+- Following a structured certification path toward SOC analyst roles
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/shaked-dadon/
+- GitHub: https://github.com/shakeddadon6-ui
