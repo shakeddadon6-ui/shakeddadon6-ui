@@ -24,6 +24,7 @@ A live cyber-threat visualization with timeline replay, layered map views, an ex
 
 Inside the AI SOC Triage Agent repository:
 
+- **Evidence pack** — controlled encoded-PowerShell run with replayable timeline, FP tuning and measurement: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/lab/evidence
 - **Detection lab** — guided, reproducible lab scenarios for practicing alert investigation: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/lab
 - **Incident write-ups** — documented incident investigations from detection to disposition: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/docs/incidents
 - **Case studies** — deeper analysis of representative alert cases: https://github.com/shakeddadon6-ui/ai-soc-triage-agent/tree/main/docs/case-studies
